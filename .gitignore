@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.expo-shared/
+*.log
+.env
+.env.*
+!.env.example
+android/
+ios/
+*.db
+*.sqlite
+*.sqlite3

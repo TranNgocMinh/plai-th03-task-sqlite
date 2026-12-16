@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "PLAI TH03 - SQLite Tasks",
+    "slug": "plai-th03-task-sqlite",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.plai.reference.th03"
+    }
+  }
+}
